@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pentathon 3.0 — Footer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Syne:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+
+</head>
+<body>
+<footer>
+
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- MAIN GRID -->
+  <div class="footer-inner">
+    <div class="footer-grid">
+
+      <!-- BRAND -->
+      <div class="glass-card brand-section">
+        <div class="brand-logo-row">
+          <svg class="brand-hex" viewBox="0 0 44 44" fill="none">
+            <polygon points="22,2 40,12 40,32 22,42 4,32 4,12"
+              stroke="rgba(163,32,255,0.7)" stroke-width="1.5" fill="rgba(163,32,255,0.06)"/>
+            <polygon points="22,8 36,16 36,30 22,38 8,30 8,16"
+              stroke="rgba(209,128,255,0.4)" stroke-width="1" fill="rgba(163,32,255,0.04)"/>
+            <circle cx="22" cy="22" r="6" fill="rgba(163,32,255,0.18)"/>
+            <circle cx="22" cy="22" r="3.5" fill="#a320ff"/>
+            <circle cx="22" cy="22" r="13"
+              stroke="rgba(163,32,255,0.3)" stroke-width="1"
+              stroke-dasharray="4 6" fill="none">
+              <animateTransform attributeName="transform" type="rotate"
+                from="0 22 22" to="360 22 22" dur="8s" repeatCount="indefinite"/>
+            </circle>
+          </svg>
+          <h1 class="brand-title">Pentathon 3.0</h1>
+        </div>
+
+        <span class="brand-badge">Hackathon · 2025</span>
+
+        <p class="brand-desc">
+          The premier 36-hour hackathon where innovators, coders, and
+          designers converge to build the future. Push limits. Break barriers.
+          Ship something legendary.
+        </p>
+        <br>
+        
+
+        <div class="brand-stats">
+          <div class="stat-chip">
+            <span class="stat-chip-num">36H</span>
+            <span class="stat-chip-label">Duration</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-chip-num">1.8K+</span>
+            <span class="stat-chip-label">Coders</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-chip-num">&#8377;5L</span>
+            <span class="stat-chip-label">Prizes</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-chip-num">06</span>
+            <span class="stat-chip-label">Tracks</span>
+          </div>
+        </div>
+
+        <div class="brand-divider"></div>
+      </div>
+
+      <!-- NAVIGATE -->
+      <div class="glass-card links-section">
+        <h3 class="footer-heading">Navigate</h3>
+        <ul class="footer-links">
+          <li><a href="#">Home    <span class="link-arrow">&#8594;</span></a></li>
+          <li><a href="#">About   <span class="link-arrow">&#8594;</span></a></li>
+          <li><a href="#">Events  <span class="link-arrow">&#8594;</span></a></li>
+          <li><a href="#">Tracks  <span class="link-arrow">&#8594;</span></a></li>
+          <li><a href="#">Team    <span class="link-arrow">&#8594;</span></a></li>
+          <li><a href="#">Contact <span class="link-arrow">&#8594;</span></a></li>
+        </ul>
+      </div>
+
+      <!-- CONNECT -->
+      <div class="glass-card social-section">
+        <h3 class="footer-heading">Connect</h3>
+        <div class="social-grid">
+
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/company/cintels-next-gen-ai/"
+             target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <svg class="icon-fill" viewBox="0 0 24 24">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            <span class="social-label">
+              LinkedIn
+              <span class="social-handle">Next Gen AI</span>
+            </span>
+          </a>
+
+          <!-- Gmail -->
+          <a href="https://mail.google.com/mail/?view=cm&amp;to=nextgenai@srmist.edu.in"
+             target="_blank" rel="noopener" class="social-link" aria-label="Email">
+            <svg class="icon-stroke" viewBox="0 0 24 24">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="M2 7l10 7 10-7"/>
+            </svg>
+            <span class="social-label">
+              Email Us
+              <span class="social-handle">nextgenai@srmist.edu.in</span>
+            </span>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/next_gen.ai/"
+             target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+            <svg class="icon-fill" viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+            </svg>
+            <span class="social-label">
+              Instagram
+              <span class="social-handle">@next_gen.ai</span>
+            </span>
+          </a>
+
+          <!-- Register Now CTA -->
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScfTiN0PIckvZsPQEgZQZA2TS9VscouBtijGaiyGc2UQ9e5TA/viewform"
+             target="_blank" rel="noopener" class="social-link cta-register" aria-label="Register">
+            <svg class="icon-stroke" viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4"/>
+              <path d="M4 20c0-4 3.582-7 8-7s8 3 8 7"/>
+              <line x1="19" y1="5" x2="19" y2="9"/>
+              <line x1="17" y1="7" x2="21" y2="7"/>
+            </svg>
+            <span class="social-label">
+              Register Now
+              <span class="social-handle">Spots filling fast </span>
+            </span>
+          </a>
+
+           
+
+
+        </div>
+      </div>
+
+      <!-- STAY UPDATED -->
+      
+
+    </div>
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="footer-bottom">
+    
+    <div class="bottom-bar">
+
+      <p class="copyright">
+        &copy; 2025 <span>Pentathon 3.0</span>. All rights reserved. Built by <span>Next Gen AI</span>.
+      </p>
+
+      <ul class="bottom-nav">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Code of Conduct</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+
+      <div class="status-dot">
+        <span class="dot"></span>
+        Systems Online
+      </div>
+
+    </div>
+  </div>
+
+</footer>
+
+
+</body>
+</html>
